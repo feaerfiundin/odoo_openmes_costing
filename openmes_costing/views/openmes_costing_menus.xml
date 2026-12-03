@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_openmes_costing" name="Costs" parent="openmes_connector.menu_openmes_root" sequence="50"
+              groups="mrp.group_mrp_user"/>
+    <menuitem id="menu_openmes_cost_analysis" name="Cost analysis" parent="menu_openmes_costing"
+              action="action_openmes_cost_analysis" sequence="10"/>
+    <menuitem id="menu_openmes_cost_anomalies" name="Anomalies" parent="menu_openmes_costing"
+              action="action_openmes_cost_anomalies" sequence="20"/>
+    <menuitem id="menu_openmes_cost_product" name="Product costs" parent="menu_openmes_costing"
+              action="action_openmes_cost_product" sequence="30"/>
+    <menuitem id="menu_openmes_cost_update" name="Cost updates" parent="menu_openmes_costing"
+              action="action_openmes_cost_update" sequence="40"/>
+    <menuitem id="menu_openmes_costing_config" name="Settings" parent="menu_openmes_costing"
+              action="action_openmes_costing_config_server" sequence="90" groups="base.group_system"/>
+</odoo>

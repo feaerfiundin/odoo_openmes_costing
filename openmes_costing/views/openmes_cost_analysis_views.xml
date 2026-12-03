@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_openmes_cost_analysis_list" model="ir.ui.view">
+        <field name="name">openmes.cost.analysis.list</field>
+        <field name="model">openmes.cost.analysis</field>
+        <field name="arch" type="xml">
+            <list string="Cost analysis" decoration-danger="is_anomaly and direction == 'high'" decoration-info="is_anomaly and direction == 'low'" create="0">
+                <field name="date_done"/>
+                <field name="work_order_id"/>
+                <field name="product_id"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="qty" sum="Total"/>
+                <field name="unit_cost"/>
+                <field name="median_cost"/>
+                <field name="deviation_pct"/>
+                <field name="z_score" optional="hide"/>
+                <field name="is_anomaly"/>
+                <field name="direction" optional="show"/>
+                <field name="driver" optional="show"/>
+                <field name="excess_cost" sum="Total"/>
+                <field name="scrap_rate" optional="hide"/>
+                <field name="unit_material" optional="hide"/>
+                <field name="unit_labor" optional="hide"/>
+                <field name="unit_additional" optional="hide"/>
+                <field name="total_cost" optional="hide" sum="Total"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_openmes_cost_analysis_pivot" model="ir.ui.view">
+        <field name="name">openmes.cost.analysis.pivot</field>
+        <field name="model">openmes.cost.analysis</field>
+        <field name="arch" type="xml">
+            <pivot string="Cost analysis" sample="1">
+                <field name="product_id" type="row"/>
+                <field name="date_done" interval="month" type="col"/>
+                <field name="unit_cost" type="measure"/>
+                <field name="excess_cost" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="view_openmes_cost_analysis_graph" model="ir.ui.view">
+        <field name="name">openmes.cost.analysis.graph</field>
+        <field name="model">openmes.cost.analysis</field>
+        <field name="arch" type="xml">
+            <graph string="Unit cost trend" type="line" sample="1">
+                <field name="date_done" interval="month"/>
+                <field name="product_id"/>
+                <field name="unit_cost" type="measure"/>
+            </graph>
+        </field>
+    </record>
+
+    <record id="view_openmes_cost_analysis_graph_excess" model="ir.ui.view">
+        <field name="name">openmes.cost.analysis.graph.excess</field>
+        <field name="model">openmes.cost.analysis</field>
+        <field name="arch" type="xml">
+            <graph string="Extra cost of anomalies" type="bar" sample="1">
+                <field name="date_done" interval="month"/>
+                <field name="driver"/>
+                <field name="excess_cost" type="measure"/>
+            </graph>
+        </field>
+    </record>
+
+    <record id="view_openmes_cost_analysis_search" model="ir.ui.view">
+        <field name="name">openmes.cost.analysis.search</field>
+        <field name="model">openmes.cost.analysis</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="product_id"/>
+                <field name="work_order_id"/>
+                <filter name="in_window" string="In the window" domain="[('in_window', '=', True)]"/>
+                <filter name="anomalies" string="Anomalies" domain="[('is_anomaly', '=', True)]"/>
+                <filter name="high" string="Above the median" domain="[('direction', '=', 'high')]"/>
+                <filter name="low" string="Below the median" domain="[('direction', '=', 'low')]"/>
+                <separator/>
+                <filter name="date_done" string="Completed" date="date_done"/>
+                <group expand="0" string="Group by">
+                    <filter name="group_product" string="Product" context="{'group_by': 'product_id'}"/>
+                    <filter name="group_month" string="Month" context="{'group_by': 'date_done:month'}"/>
+                    <filter name="group_driver" string="Main driver" context="{'group_by': 'driver'}"/>
+                    <filter name="group_direction" string="Direction" context="{'group_by': 'direction'}"/>
+                    <filter name="group_company" string="Company" context="{'group_by': 'company_id'}" groups="base.group_multi_company"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_openmes_cost_analysis" model="ir.actions.act_window">
+        <field name="name">Cost analysis</field>
+        <field name="res_model">openmes.cost.analysis</field>
+        <field name="view_mode">pivot,graph,list</field>
+        <field name="context">{}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No settled work order with a cost yet</p>
+            <p>Completed OpenMES work orders appear here once their settlement is fetched.</p>
+        </field>
+    </record>
+
+    <record id="action_openmes_cost_anomalies" model="ir.actions.act_window">
+        <field name="name">Cost anomalies</field>
+        <field name="res_model">openmes.cost.analysis</field>
+        <field name="view_mode">list,graph,pivot</field>
+        <field name="domain">[('is_anomaly', '=', True)]</field>
+        <field name="context">{'search_default_high': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No anomaly</p>
+            <p>An order is listed when its unit cost is far from the median of its product, once the product has enough orders in the window.</p>
+        </field>
+    </record>
+    <record id="action_openmes_cost_anomalies_view_graph" model="ir.actions.act_window.view">
+        <field name="act_window_id" ref="action_openmes_cost_anomalies"/>
+        <field name="sequence">20</field>
+        <field name="view_mode">graph</field>
+        <field name="view_id" ref="view_openmes_cost_analysis_graph_excess"/>
+    </record>
+
+    <record id="view_openmes_cost_product_list" model="ir.ui.view">
+        <field name="name">openmes.cost.product.list</field>
+        <field name="model">openmes.cost.product</field>
+        <field name="arch" type="xml">
+            <list string="Product costs" create="0">
+                <field name="product_id"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="order_count"/>
+                <field name="median_cost"/>
+                <field name="mean_cost"/>
+                <field name="current_cost"/>
+                <field name="variation_pct"/>
+                <field name="min_cost" optional="show"/>
+                <field name="max_cost" optional="show"/>
+                <field name="mad" optional="hide"/>
+                <field name="anomaly_count"/>
+                <field name="excess_cost" sum="Total"/>
+                <field name="last_done" optional="show"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_openmes_cost_product_search" model="ir.ui.view">
+        <field name="name">openmes.cost.product.search</field>
+        <field name="model">openmes.cost.product</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="product_id"/>
+                <filter name="with_anomalies" string="With anomalies" domain="[('anomaly_count', '>', 0)]"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_openmes_cost_product" model="ir.actions.act_window">
+        <field name="name">Product costs</field>
+        <field name="res_model">openmes.cost.product</field>
+        <field name="view_mode">list</field>
+    </record>
+</odoo>

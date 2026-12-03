@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_openmes_costing_config_form" model="ir.ui.view">
+        <field name="name">openmes.costing.config.form</field>
+        <field name="model">openmes.costing.config</field>
+        <field name="arch" type="xml">
+            <form string="Costing settings">
+                <header>
+                    <button name="action_recompute_all" type="object" string="Recompute all costs" class="btn-primary"
+                            invisible="not enabled"
+                            confirm="Recompute the cost of every product from the orders in the window? Changes follow the rules below: small ones are applied, the others proposed."/>
+                </header>
+                <sheet>
+                    <group>
+                        <group string="Cost of the products">
+                            <field name="company_id" groups="base.group_multi_company" readonly="1"/>
+                            <field name="enabled"/>
+                            <field name="window_months"/>
+                            <field name="ignore_currency"/>
+                        </group>
+                        <group string="When the new cost is applied by itself">
+                            <field name="low_orders"/>
+                            <field name="mid_orders"/>
+                            <field name="tolerance_mid"/>
+                            <field name="tolerance_high"/>
+                        </group>
+                    </group>
+                    <div class="text-muted mb-3">
+                        The new cost of a product is the median of the unit cost of its orders in the window.
+                        With few orders (up to the first number) a manager always approves. With more, up to the second
+                        number, it is applied by itself when it changes the current cost by no more than the tight
+                        tolerance; with even more orders, by no more than the wide one. A larger change is proposed to a
+                        manager, as an activity on the proposal.
+                    </div>
+                    <group string="Anomalies">
+                        <field name="anomaly_threshold"/>
+                        <field name="anomaly_min_orders"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_openmes_costing_config_server" model="ir.actions.server">
+        <field name="name">Costing settings</field>
+        <field name="model_id" ref="model_openmes_costing_config"/>
+        <field name="state">code</field>
+        <field name="code">action = model.action_open()</field>
+    </record>
+</odoo>

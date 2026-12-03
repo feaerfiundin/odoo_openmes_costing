@@ -1,0 +1,970 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* openmes_costing
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0-20261112\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-03 06:25+0000\n"
+"PO-Revision-Date: 2026-12-03 06:25+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: openmes_costing
+#. odoo-python
+#: code:addons/openmes_costing/models/openmes_costing_config.py:0
+msgid "%(count)s orders, change of %(var).2f%% beyond ±%(tol).1f%%."
+msgstr ""
+
+#. module: openmes_costing
+#. odoo-python
+#: code:addons/openmes_costing/models/openmes_costing_config.py:0
+msgid "%(count)s orders, change of %(var).2f%% within ±%(tol).1f%%."
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,help:openmes_costing.field_openmes_costing_config__anomaly_min_orders
+msgid "A product with fewer orders in the window has no anomalies."
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields.selection,name:openmes_costing.selection__openmes_cost_analysis__direction__high
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_analysis_search
+msgid "Above the median"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__additional_cost
+msgid "Additional costs"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields.selection,name:openmes_costing.selection__openmes_cost_analysis__driver__additional
+msgid "Additional costs (machines, energy…)"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,help:openmes_costing.field_openmes_costing_config__anomaly_threshold
+msgid ""
+"An order is anomalous when its unit cost is more than this many robust "
+"standard deviations from the median of the product. The scale is the larger "
+"of 1.4826 × MAD and 2% of the median."
+msgstr ""
+
+#. module: openmes_costing
+#: model_terms:ir.actions.act_window,help:openmes_costing.action_openmes_cost_anomalies
+msgid ""
+"An order is listed when its unit cost is far from the median of its product,"
+" once the product has enough orders in the window."
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__anomaly_count
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_product__anomaly_count
+#: model:ir.ui.menu,name:openmes_costing.menu_openmes_cost_anomalies
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_analysis_search
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_costing_config_form
+msgid "Anomalies"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__is_anomaly
+msgid "Anomaly"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_costing_config__anomaly_threshold
+msgid "Anomaly threshold"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields.selection,name:openmes_costing.selection__openmes_cost_update__state__applied
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_update_search
+msgid "Applied"
+msgstr ""
+
+#. module: openmes_costing
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_update_form
+msgid "Approve"
+msgstr ""
+
+#. module: openmes_costing
+#. odoo-python
+#: code:addons/openmes_costing/models/openmes_cost_update.py:0
+msgid "Approve the new cost of %s"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields.selection,name:openmes_costing.selection__openmes_cost_update__mode__manual
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_update_search
+msgid "Approved by a person"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields.selection,name:openmes_costing.selection__openmes_cost_update__mode__auto
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_update_search
+msgid "Automatic"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields.selection,name:openmes_costing.selection__openmes_cost_analysis__direction__low
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_analysis_search
+msgid "Below the median"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__variation_pct
+msgid "Change (%)"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,help:openmes_costing.field_openmes_costing_config__tolerance_mid
+msgid ""
+"Change in percent of the current cost up to which the new cost is applied "
+"automatically."
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__company_id
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_product__company_id
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__company_id
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_costing_config__company_id
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_analysis_search
+msgid "Company"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__date_done
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_analysis_search
+msgid "Completed"
+msgstr ""
+
+#. module: openmes_costing
+#: model_terms:ir.actions.act_window,help:openmes_costing.action_openmes_cost_analysis
+msgid ""
+"Completed OpenMES work orders appear here once their settlement is fetched."
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.actions.act_window,name:openmes_costing.action_openmes_cost_analysis
+#: model:ir.ui.menu,name:openmes_costing.menu_openmes_cost_analysis
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_analysis_list
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_analysis_pivot
+msgid "Cost analysis"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.actions.act_window,name:openmes_costing.action_openmes_cost_anomalies
+msgid "Cost anomalies"
+msgstr ""
+
+#. module: openmes_costing
+#. odoo-python
+#: code:addons/openmes_costing/models/openmes_cost_update.py:0
+msgid "Cost of %(product)s changed from %(old)s to %(new)s (%(reason)s)"
+msgstr ""
+
+#. module: openmes_costing
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_costing_config_form
+msgid "Cost of the products"
+msgstr ""
+
+#. module: openmes_costing
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_update_form
+msgid "Cost update"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.actions.act_window,name:openmes_costing.action_openmes_cost_update
+#: model:ir.ui.menu,name:openmes_costing.menu_openmes_cost_update
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_update_list
+msgid "Cost updates"
+msgstr ""
+
+#. module: openmes_costing
+#. odoo-python
+#: code:addons/openmes_costing/models/openmes_costing_config.py:0
+#: model:ir.actions.server,name:openmes_costing.action_openmes_costing_config_server
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_costing_config_form
+msgid "Costing settings"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.ui.menu,name:openmes_costing.menu_openmes_costing
+msgid "Costs"
+msgstr ""
+
+#. module: openmes_costing
+#. odoo-python
+#: code:addons/openmes_costing/models/openmes_costing_config.py:0
+msgid "Costs recomputed for %s product(s)."
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__create_uid
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_costing_config__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__create_date
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_costing_config__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__currency_id
+msgid "Currency"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_product__current_cost
+msgid "Current cost"
+msgstr ""
+
+#. module: openmes_costing
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_update_list
+msgid "Date"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__decided_by
+msgid "Decided By"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__decided_on
+msgid "Decided On"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__deviation_pct
+msgid "Deviation from the median (%)"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__direction
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_analysis_search
+msgid "Direction"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__display_name
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_product__display_name
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__display_name
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_costing_config__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,help:openmes_costing.field_openmes_cost_analysis__z_score
+msgid "Distance from the median in robust standard deviations."
+msgstr ""
+
+#. module: openmes_costing
+#: model_terms:ir.actions.act_window,help:openmes_costing.action_openmes_cost_update
+msgid ""
+"Each time a work order is settled, the cost of its product is recomputed "
+"from the orders of the window."
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__excess_cost
+msgid "Extra cost"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_product__excess_cost
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_analysis_graph_excess
+msgid "Extra cost of anomalies"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,help:openmes_costing.field_openmes_cost_update__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: openmes_costing
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_analysis_search
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_update_search
+msgid "Group by"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,help:openmes_costing.field_openmes_cost_update__mode
+msgid "How an applied change was decided."
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__id
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_product__id
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__id
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_costing_config__id
+msgid "ID"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,help:openmes_costing.field_openmes_cost_update__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,help:openmes_costing.field_openmes_cost_update__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,help:openmes_costing.field_openmes_cost_update__message_has_error
+#: model:ir.model.fields,help:openmes_costing.field_openmes_cost_update__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_costing_config__ignore_currency
+msgid "Ignore currency"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__in_window
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_analysis_search
+msgid "In the window"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields.selection,name:openmes_costing.selection__openmes_cost_analysis__driver__labor
+msgid "Labour"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__labor_cost
+msgid "Labour cost"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__write_uid
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_costing_config__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__write_date
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_costing_config__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_product__last_done
+msgid "Last order"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__mad
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_product__mad
+msgid "MAD"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__driver
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_analysis_search
+msgid "Main driver"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__material_cost
+msgid "Material cost"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields.selection,name:openmes_costing.selection__openmes_cost_analysis__driver__material
+msgid "Materials"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_product__max_cost
+msgid "Maximum"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_product__mean_cost
+msgid "Mean"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__mean_cost
+msgid "Mean cost"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__mean_cost
+msgid "Mean unit cost"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_product__median_cost
+msgid "Median"
+msgstr ""
+
+#. module: openmes_costing
+#. odoo-python
+#: code:addons/openmes_costing/models/openmes_cost_update.py:0
+msgid ""
+"Median %(median)s over %(count)s order(s), current cost %(old)s. %(reason)s"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,help:openmes_costing.field_openmes_cost_analysis__mad
+msgid "Median absolute deviation of the unit cost."
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__median_cost
+msgid "Median cost"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__median_cost
+msgid "Median unit cost"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_product__variation_pct
+msgid "Median vs current (%)"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_product__min_cost
+msgid "Minimum"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__mode
+msgid "Mode"
+msgstr ""
+
+#. module: openmes_costing
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_analysis_search
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_update_search
+msgid "Month"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__new_cost
+msgid "New cost"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: openmes_costing
+#: model_terms:ir.actions.act_window,help:openmes_costing.action_openmes_cost_anomalies
+msgid "No anomaly"
+msgstr ""
+
+#. module: openmes_costing
+#: model_terms:ir.actions.act_window,help:openmes_costing.action_openmes_cost_update
+msgid "No cost update yet"
+msgstr ""
+
+#. module: openmes_costing
+#: model_terms:ir.actions.act_window,help:openmes_costing.action_openmes_cost_analysis
+msgid "No settled work order with a cost yet"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,help:openmes_costing.field_openmes_cost_update__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,help:openmes_costing.field_openmes_cost_update__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: openmes_costing
+#. odoo-python
+#: code:addons/openmes_costing/models/openmes_costing_config.py:0
+msgid "Only %(count)s order(s): up to %(limit)s a person decides."
+msgstr ""
+
+#. module: openmes_costing
+#. odoo-python
+#: code:addons/openmes_costing/models/openmes_cost_update.py:0
+msgid "Only a change waiting for approval can be approved."
+msgstr ""
+
+#. module: openmes_costing
+#. odoo-python
+#: code:addons/openmes_costing/models/openmes_cost_update.py:0
+msgid "Only a change waiting for approval can be rejected."
+msgstr ""
+
+#. module: openmes_costing
+#. odoo-python
+#: code:addons/openmes_costing/models/openmes_cost_update.py:0
+msgid "Only manufacturing managers can approve or reject a cost change."
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,help:openmes_costing.field_openmes_costing_config__window_months
+msgid "Only work orders completed in this many months count."
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model,name:openmes_costing.model_openmes_cost_analysis
+msgid "OpenMES Cost Analysis"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model,name:openmes_costing.model_openmes_costing_config
+msgid "OpenMES Costing Settings"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model,name:openmes_costing.model_openmes_cost_product
+msgid "OpenMES Product Cost Statistics"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model,name:openmes_costing.model_openmes_cost_update
+msgid "OpenMES Product Cost Update"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model,name:openmes_costing.model_openmes_work_order
+msgid "OpenMES Work Order"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,help:openmes_costing.field_openmes_costing_config__ignore_currency
+msgid ""
+"OpenMES costs are in its own currency and are never converted. By default "
+"only orders whose cost currency is the company currency count; tick this "
+"when the two are the same money under another code."
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_product__order_count
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__order_count
+msgid "Orders"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__orders_in_window
+msgid "Orders in the window"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,help:openmes_costing.field_openmes_cost_update__order_count
+msgid "Orders in the window the median rests on."
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_costing_config__anomaly_min_orders
+msgid "Orders needed to judge"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__old_cost
+msgid "Previous cost"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__qty
+msgid "Produced"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__product_id
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_product__product_id
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__product_id
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_analysis_search
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_update_search
+msgid "Product"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.actions.act_window,name:openmes_costing.action_openmes_cost_product
+#: model:ir.ui.menu,name:openmes_costing.menu_openmes_cost_product
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_product_list
+msgid "Product costs"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_costing_config__low_orders
+msgid "Proposal up to (orders)"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__reason
+msgid "Reason"
+msgstr ""
+
+#. module: openmes_costing
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_costing_config_form
+msgid "Recompute all costs"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,help:openmes_costing.field_openmes_costing_config__enabled
+msgid ""
+"Recompute the cost of a product each time an OpenMES work order of it is "
+"settled. The reports work whatever this says."
+msgstr ""
+
+#. module: openmes_costing
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_costing_config_form
+msgid ""
+"Recompute the cost of every product from the orders in the window? Changes "
+"follow the rules below: small ones are applied, the others proposed."
+msgstr ""
+
+#. module: openmes_costing
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_update_form
+msgid "Reject"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields.selection,name:openmes_costing.selection__openmes_cost_update__state__rejected
+msgid "Rejected"
+msgstr ""
+
+#. module: openmes_costing
+#. odoo-python
+#: code:addons/openmes_costing/models/openmes_cost_update.py:0
+msgid "Rejected by %s."
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields.selection,name:openmes_costing.selection__openmes_cost_update__state__superseded
+msgid "Replaced"
+msgstr ""
+
+#. module: openmes_costing
+#. odoo-python
+#: code:addons/openmes_costing/models/openmes_cost_update.py:0
+msgid "Replaced by an automatic update."
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__z_score
+msgid "Robust deviation"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__scrap_qty
+msgid "Scrap"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__scrap_rate
+msgid "Scrap rate (%)"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.ui.menu,name:openmes_costing.menu_openmes_costing_config
+msgid "Settings"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__state
+msgid "State"
+msgstr ""
+
+#. module: openmes_costing
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_update_search
+msgid "Status"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,help:openmes_costing.field_openmes_cost_update__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: openmes_costing
+#. odoo-python
+#: code:addons/openmes_costing/models/openmes_costing_config.py:0
+msgid "The cost does not change."
+msgstr ""
+
+#. module: openmes_costing
+#. odoo-python
+#: code:addons/openmes_costing/models/openmes_cost_update.py:0
+msgid ""
+"The new cost could not be sent to OpenMES now; the next daily sync will send"
+" it."
+msgstr ""
+
+#. module: openmes_costing
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_costing_config_form
+msgid ""
+"The new cost of a product is the median of the unit cost of its orders in the window.\n"
+"                        With few orders (up to the first number) a manager always approves. With more, up to the second\n"
+"                        number, it is applied by itself when it changes the current cost by no more than the tight\n"
+"                        tolerance; with even more orders, by no more than the wide one. A larger change is proposed to a\n"
+"                        manager, as an activity on the proposal."
+msgstr ""
+
+#. module: openmes_costing
+#. odoo-python
+#: code:addons/openmes_costing/models/openmes_costing_config.py:0
+msgid "The product has no cost yet to compare with."
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,help:openmes_costing.field_openmes_costing_config__tolerance_high
+msgid ""
+"The same, for products with more orders than the tight tolerance covers."
+msgstr ""
+
+#. module: openmes_costing
+#. odoo-python
+#: code:addons/openmes_costing/models/openmes_costing_config.py:0
+msgid "The tight tolerance range cannot end before the proposal range."
+msgstr ""
+
+#. module: openmes_costing
+#. odoo-python
+#: code:addons/openmes_costing/models/openmes_costing_config.py:0
+msgid "The window and the numbers of orders must be at least 1."
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.constraint,message:openmes_costing.constraint_openmes_costing_config_company_unique
+msgid "There is one costing setting per company."
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_costing_config__tolerance_mid
+msgid "Tight tolerance (%)"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_costing_config__mid_orders
+msgid "Tight tolerance up to (orders)"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields.selection,name:openmes_costing.selection__openmes_cost_update__state__pending
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_update_search
+msgid "To approve"
+msgstr ""
+
+#. module: openmes_costing
+#. odoo-python
+#: code:addons/openmes_costing/models/openmes_costing_config.py:0
+msgid ""
+"Tolerances cannot be negative and the anomaly threshold must be positive."
+msgstr ""
+
+#. module: openmes_costing
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_analysis_list
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_product_list
+msgid "Total"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__total_cost
+msgid "Total cost"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,help:openmes_costing.field_openmes_cost_update__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__unit_additional
+msgid "Unit additional"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__unit_cost
+msgid "Unit cost"
+msgstr ""
+
+#. module: openmes_costing
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_analysis_graph
+msgid "Unit cost trend"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__unit_labor
+msgid "Unit labour"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__unit_material
+msgid "Unit material"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_costing_config__enabled
+msgid "Update product costs"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_update__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,help:openmes_costing.field_openmes_cost_update__website_message_ids
+msgid "Website communication history"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,help:openmes_costing.field_openmes_cost_analysis__excess_cost
+msgid ""
+"What an anomaly above the median cost beyond the median: (unit cost − "
+"median) × produced."
+msgstr ""
+
+#. module: openmes_costing
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_costing_config_form
+msgid "When the new cost is applied by itself"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_costing_config__tolerance_high
+msgid "Wide tolerance (%)"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_costing_config__window_months
+msgid "Window (months)"
+msgstr ""
+
+#. module: openmes_costing
+#: model_terms:ir.ui.view,arch_db:openmes_costing.view_openmes_cost_product_search
+msgid "With anomalies"
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,help:openmes_costing.field_openmes_costing_config__mid_orders
+msgid ""
+"With more than the previous and up to this many orders the tight tolerance "
+"applies; with more orders the wide one."
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,help:openmes_costing.field_openmes_costing_config__low_orders
+msgid ""
+"With this many valid orders or fewer the new cost is always proposed, never "
+"applied by itself."
+msgstr ""
+
+#. module: openmes_costing
+#: model:ir.model.fields,field_description:openmes_costing.field_openmes_cost_analysis__work_order_id
+msgid "Work Order"
+msgstr ""

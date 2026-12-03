@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_openmes_cost_update_list" model="ir.ui.view">
+        <field name="name">openmes.cost.update.list</field>
+        <field name="model">openmes.cost.update</field>
+        <field name="arch" type="xml">
+            <list string="Cost updates" decoration-warning="state == 'pending'" decoration-muted="state in ('superseded', 'rejected')">
+                <field name="create_date" string="Date"/>
+                <field name="product_id"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="order_count"/>
+                <field name="old_cost"/>
+                <field name="median_cost"/>
+                <field name="mean_cost" optional="hide"/>
+                <field name="variation_pct"/>
+                <field name="state" widget="badge" decoration-warning="state == 'pending'" decoration-success="state == 'applied'"/>
+                <field name="mode" optional="show"/>
+                <field name="reason" optional="show"/>
+                <field name="currency_id" column_invisible="True"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_openmes_cost_update_form" model="ir.ui.view">
+        <field name="name">openmes.cost.update.form</field>
+        <field name="model">openmes.cost.update</field>
+        <field name="arch" type="xml">
+            <form string="Cost update" create="0" delete="0">
+                <header>
+                    <button name="action_approve" type="object" string="Approve" class="btn-primary" invisible="state != 'pending'"/>
+                    <button name="action_reject" type="object" string="Reject" invisible="state != 'pending'"/>
+                    <field name="state" widget="statusbar" statusbar_visible="pending,applied"/>
+                </header>
+                <sheet>
+                    <div class="oe_title"><h1><field name="product_id"/></h1></div>
+                    <group>
+                        <group>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                            <field name="order_count"/>
+                            <field name="old_cost"/>
+                            <field name="new_cost"/>
+                            <field name="variation_pct"/>
+                        </group>
+                        <group>
+                            <field name="median_cost"/>
+                            <field name="mean_cost"/>
+                            <field name="mode"/>
+                            <field name="decided_by"/>
+                            <field name="decided_on"/>
+                        </group>
+                    </group>
+                    <field name="reason"/>
+                    <field name="currency_id" invisible="1"/>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_openmes_cost_update_search" model="ir.ui.view">
+        <field name="name">openmes.cost.update.search</field>
+        <field name="model">openmes.cost.update</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="product_id"/>
+                <filter name="pending" string="To approve" domain="[('state', '=', 'pending')]"/>
+                <filter name="applied" string="Applied" domain="[('state', '=', 'applied')]"/>
+                <separator/>
+                <filter name="auto" string="Automatic" domain="[('mode', '=', 'auto')]"/>
+                <filter name="manual" string="Approved by a person" domain="[('mode', '=', 'manual')]"/>
+                <group expand="0" string="Group by">
+                    <filter name="group_product" string="Product" context="{'group_by': 'product_id'}"/>
+                    <filter name="group_state" string="Status" context="{'group_by': 'state'}"/>
+                    <filter name="group_month" string="Month" context="{'group_by': 'create_date:month'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_openmes_cost_update" model="ir.actions.act_window">
+        <field name="name">Cost updates</field>
+        <field name="res_model">openmes.cost.update</field>
+        <field name="view_mode">list,form</field>
+        <field name="context">{'search_default_pending': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No cost update yet</p>
+            <p>Each time a work order is settled, the cost of its product is recomputed from the orders of the window.</p>
+        </field>
+    </record>
+</odoo>

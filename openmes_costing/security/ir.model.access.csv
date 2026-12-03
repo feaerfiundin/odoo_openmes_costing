@@ -1,0 +1,7 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_openmes_costing_config_user,openmes.costing.config user,model_openmes_costing_config,mrp.group_mrp_user,1,0,0,0
+access_openmes_costing_config_admin,openmes.costing.config admin,model_openmes_costing_config,base.group_system,1,1,1,1
+access_openmes_cost_update_user,openmes.cost.update user,model_openmes_cost_update,mrp.group_mrp_user,1,0,0,0
+access_openmes_cost_update_manager,openmes.cost.update manager,model_openmes_cost_update,mrp.group_mrp_manager,1,1,0,0
+access_openmes_cost_analysis_user,openmes.cost.analysis user,model_openmes_cost_analysis,mrp.group_mrp_user,1,0,0,0
+access_openmes_cost_product_user,openmes.cost.product user,model_openmes_cost_product,mrp.group_mrp_user,1,0,0,0
