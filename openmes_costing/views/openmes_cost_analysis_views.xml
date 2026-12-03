@@ -110,6 +110,12 @@
             <p>An order is listed when its unit cost is far from the median of its product, once the product has enough orders in the window.</p>
         </field>
     </record>
+    <record id="action_openmes_cost_anomalies_view_list" model="ir.actions.act_window.view">
+        <field name="act_window_id" ref="action_openmes_cost_anomalies"/>
+        <field name="sequence">10</field>
+        <field name="view_mode">list</field>
+        <field name="view_id" ref="view_openmes_cost_analysis_list"/>
+    </record>
     <record id="action_openmes_cost_anomalies_view_graph" model="ir.actions.act_window.view">
         <field name="act_window_id" ref="action_openmes_cost_anomalies"/>
         <field name="sequence">20</field>
