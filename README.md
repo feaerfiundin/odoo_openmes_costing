@@ -1,3 +1,5 @@
+> **Archiviato.** Questo progetto ora è in [feaerfiundin/odoo-modules](https://github.com/feaerfiundin/odoo-modules) (cartella openmes_costing). Questo repository non è più aggiornato.
+
 # OpenMES Costing (Odoo 18)
 
 Odoo module that uses the production cost OpenMES reports for every finished
